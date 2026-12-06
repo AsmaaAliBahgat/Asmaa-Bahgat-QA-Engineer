@@ -2,6 +2,7 @@
 
 ## Project Overview
 
+https://demo.opencart.com/
 This project focuses on manual testing of the OpenCart e-commerce application, specifically the Shopping Cart, Shipping Estimation, Tax Calculation, and Cart Totals functionalities.
 
 The objective is to evaluate the correctness and consistency of cart calculations across different user actions and session states.
