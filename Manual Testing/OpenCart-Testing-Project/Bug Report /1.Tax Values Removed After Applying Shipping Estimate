@@ -1,16 +1,11 @@
 1.Tax Values Removed After Applying Shipping Estimate
 Environment
-OpenCart Public Demo
-Browser
-Google Chrome
-Severity
-High
-Priority
-High
-Bug Type
-Functional / Data Integrity
-Status
-New
+OpenCart Public Demo : https://demo.opencart.com/
+Browser : Google Chrome
+Severity : High
+Priority : High
+Bug Type : Functional / Data Integrity
+Status : New
 
 
 2. Description
@@ -59,9 +54,6 @@ The shipping charge is applied successfully.
 Previously displayed Eco Tax and VAT values are removed from the cart totals.
 The missing tax values remain absent after refreshing the page.
 The original tax state is restored only after the user logs out and logs back in.
-
-Severity: High
-Priority: High
 
 Test Evidence
 
